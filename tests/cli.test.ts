@@ -3,6 +3,8 @@ import { copyFileSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import plugin from "../src/index.ts";
+import recommended from "../recommended.json" with { type: "json" };
 import { afterEach, beforeEach, expect, it } from "vitest";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
@@ -29,6 +31,12 @@ function lint(fixture: string, ...flags: string[]) {
     output: readFileSync(file, "utf8"),
   };
 }
+
+it("recommended.json enables every rule", () => {
+  expect(Object.keys(recommended.rules)).toEqual(
+    Object.keys(plugin.rules).map((rule) => `base-ui/${rule}`),
+  );
+});
 
 it("reports every rule on the invalid fixture", () => {
   const { status, codes } = lint("invalid.tsx");

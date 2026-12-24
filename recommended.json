@@ -1,0 +1,18 @@
+{
+  "jsPlugins": ["./dist/index.mjs"],
+  "rules": {
+    "base-ui/no-cancel-after-await": "error",
+    "base-ui/no-combobox-label-for-input": "error",
+    "base-ui/no-component-as-render": "error",
+    "base-ui/no-unknown-css-vars": "error",
+    "base-ui/no-unknown-data-attributes": "error",
+    "base-ui/render-function-spread-props": "error",
+    "base-ui/require-keep-mounted-for-lazy-avatar": "error",
+    "base-ui/require-keep-mounted-with-animate-presence": "error",
+    "base-ui/require-native-button-false": "error",
+    "base-ui/require-native-button-true": "error",
+    "base-ui/require-select-items": "error",
+    "base-ui/require-toggle-value": "error",
+    "base-ui/valid-part-hierarchy": "error"
+  }
+}

@@ -27,16 +27,15 @@ Every rule comes from the Base UI docs or source, and reports only what it can b
 npm install -D oxlint-plugin-base-ui
 ```
 
-Enable the rules in `.oxlintrc.json`:
+Rules are off until you enable them. Turn them all on in `.oxlintrc.json`:
 
 ```json
 {
-  "jsPlugins": ["oxlint-plugin-base-ui"],
-  "rules": {
-    "base-ui/require-select-items": "error"
-  }
+  "extends": ["./node_modules/oxlint-plugin-base-ui/recommended.json"]
 }
 ```
+
+To turn one off, add it to `rules`, as in `"base-ui/require-select-items": "off"`.
 
 ## Rules
 

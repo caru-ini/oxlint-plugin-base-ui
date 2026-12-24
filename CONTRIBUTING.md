@@ -47,7 +47,7 @@ pnpm check
 
 - Test code that must not be reported, as well as code that must.
 - `tests/runtime-claims.test.tsx` and `tests/hierarchy-runtime.test.tsx` render the real Base UI to prove what the rules assume. A new rule adds its claim there.
-- A new rule also goes in `src/index.ts`, `tests/fixtures/` and the table in `README.md`.
+- A new rule also goes in `src/index.ts`, `recommended.json`, `tests/fixtures/` and the table in `README.md`.
 - Never edit `src/metadata.generated.ts`. After updating `@base-ui/react`, run `pnpm generate:metadata`.
 
 ## Commits and pull requests

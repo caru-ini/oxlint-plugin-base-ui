@@ -13,7 +13,8 @@
     "url": "git+https://github.com/caru-ini/oxlint-plugin-base-ui.git"
   },
   "files": [
-    "dist"
+    "dist",
+    "recommended.json"
   ],
   "type": "module",
   "exports": {
