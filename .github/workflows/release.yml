@@ -18,10 +18,7 @@ jobs:
         with:
           node-version: 24
       - run: pnpm install --frozen-lockfile
-      - run: pnpm typecheck
-      - run: pnpm lint
-      - run: pnpm format:check
-      - run: pnpm test
+      - run: pnpm check
       # The tag is the only source of the version; package.json stays at 0.0.0.
       - run: npm pkg set version="${GITHUB_REF_NAME#v}"
       - run: pnpm publish --no-git-checks --tag ${{ contains(github.ref_name, '-') && 'next' || 'latest' }}

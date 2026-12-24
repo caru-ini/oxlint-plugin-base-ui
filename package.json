@@ -24,6 +24,7 @@
   },
   "scripts": {
     "build": "tsdown",
+    "check": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm test",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
     "generate:metadata": "node scripts/generate-metadata.ts",

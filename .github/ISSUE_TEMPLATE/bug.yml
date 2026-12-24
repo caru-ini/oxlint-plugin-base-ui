@@ -1,0 +1,26 @@
+name: Bug
+description: A rule reports correct code, misses a mistake, or crashes.
+labels: [bug]
+body:
+  - type: textarea
+    id: code
+    attributes:
+      label: Code
+      description: The smallest snippet that shows the problem, with its imports.
+      render: tsx
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The rule, what it reported, and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: oxlint, oxlint-plugin-base-ui and @base-ui/react.
+    validations:
+      required: true
