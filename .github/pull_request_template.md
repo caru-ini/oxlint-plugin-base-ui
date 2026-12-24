@@ -1,9 +1,30 @@
-<!-- Read CONTRIBUTING.md first. -->
+<!-- Read CONTRIBUTING.md first. Pull requests outside its rules are closed. -->
 
-## What and why
+## Kind
+
+<!-- Keep one. -->
+
+- Bug fix
+- Doc fix
+- Requested by a maintainer in #
 
 Issue: #
 
+## What and why
+
 ## How you checked it
 
-<!-- What you ran and what you saw. -->
+<!-- How you found the problem, what you ran, and what you saw. "Tests pass" is not evidence. -->
+
+## AI tools
+
+<!-- The harness and the model that wrote the code, or "None". -->
+
+Harness:
+Model:
+
+## Checklist
+
+- [ ] I read every changed line.
+- [ ] This pull request fixes one problem and changes nothing else.
+- [ ] `pnpm check` passes.

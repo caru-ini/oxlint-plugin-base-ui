@@ -1,0 +1,23 @@
+name: Rule or feature
+description: A Base UI mistake a rule should catch, or a change to an existing rule.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Code that passes tsc, and what goes wrong at runtime.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Link the Base UI docs or source that explains it.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What you would like reported. Don't open a pull request unless a maintainer asks for one here.
